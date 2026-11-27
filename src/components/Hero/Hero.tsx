@@ -11,7 +11,7 @@ const Hero = () => {
       <div className={styles.container}>
         <div className={styles.badge}>
           <ShieldCheck size={16} className={styles.badgeIcon} />
-          <span>cuidado inteligente para el hogar</span>
+          <span>Cuidado inteligente para el hogar</span>
         </div>
 
         <h1 className={styles.title}>Tu paz mental es nuestra prioridad</h1>

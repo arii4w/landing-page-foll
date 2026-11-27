@@ -5,7 +5,7 @@ import appImage from '../../assets/app-image.png';
 
 const Features = () => {
   return (
-    <section className={styles.featuresSection} id="features">
+    <section className={styles.featuresSection}  id="proteccion-integral">
       <div className={styles.container}>
         <div className={styles.header}>
           <h2 className={styles.title}>Protección Integral</h2>
