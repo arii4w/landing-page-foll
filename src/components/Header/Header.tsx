@@ -1,6 +1,8 @@
 import styles from './Header.module.css';
 import logoFoll from '../../assets/logo-foll.svg';
 
+const FOLL_FRONTEND_URL = 'https://foll-kong-nznacxnfgq-uc.a.run.app';
+
 const Header = () => {
   return (
     <header className={styles.header}>
@@ -22,10 +24,10 @@ const Header = () => {
         </nav>
 
         <div className={styles.actions}>
-          <a href="https://foll-beta.vercel.app/login" target="_blank" rel="noopener noreferrer">
+          <a href={`${FOLL_FRONTEND_URL}/login`} target="_blank" rel="noopener noreferrer">
             <button className={styles.loginBtn}>Iniciar Sesión</button>
           </a>
-          <a href="https://foll-beta.vercel.app/register" target="_blank" rel="noopener noreferrer">
+          <a href={`${FOLL_FRONTEND_URL}/register`} target="_blank" rel="noopener noreferrer">
             <button className={styles.registerBtn}>Registrarse</button>
           </a>
         </div>
