@@ -1,7 +1,7 @@
 import styles from './Header.module.css';
 import logoFoll from '../../assets/logo-foll.svg';
 
-const FOLL_FRONTEND_URL = 'https://foll-kong-nznacxnfgq-uc.a.run.app';
+const FOLL_FRONTEND_URL = 'https://foll-beta.vercel.app';
 
 const Header = () => {
   return (
