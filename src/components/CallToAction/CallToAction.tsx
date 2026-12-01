@@ -7,7 +7,7 @@ const CallToAction = () => {
         <div className={styles.card}>
           <h2 className={styles.title}>Comienza tu prueba gratuita</h2>
           <p className={styles.subtitle}>
-            Únete a más de 5,000 familias que ya confían en Foll. Sin compromiso de permanencia.
+            Sé parte de las primeras 500 familias que buscamos acompañar con Foll. Protege a quienes más quieres, sin compromiso de permanencia.
           </p>
           
           <button className={styles.ctaButton}>

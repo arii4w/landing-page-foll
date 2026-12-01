@@ -51,8 +51,8 @@ const VideoSection = () => {
             <div className={styles.iconWrapper}>
               <HeartPulse size={20} className={styles.icon} />
             </div>
-            <h4>Salud Preventiva</h4>
-            <p>Analiza patrones de sueño y actividad diaria para prevenir riesgos de salud.</p>
+            <h4>Autonomía y Seguridad</h4>
+            <p>Brinda mayor independencia al adulto mayor y tranquilidad a sus familiares</p>
           </div>
         </div>
       </div>
